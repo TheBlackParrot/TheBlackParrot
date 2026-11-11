@@ -9,6 +9,14 @@ I'm comfortable using:
 - C#
 - Lua
 
+### Where to find me
+- [Altstream](https://altstream.online/theblackparrot)
+- [Discord](https://discord.gg/gCDJYbzxar) (or @theblackparrot)
+- [GitHub](https://github.com/TheBlackParrot) *(only used for contributing to other repositories at this point)*
+- <a rel="me" href="https://chitter.xyz/@TheBlackParrot">Mastodon</a>
+- Telegram (@TheBlackParrot)
+- [Twitch](https://twitch.tv/theblackparrot)
+
 ----
 
 ### Streaming overlays:
@@ -69,7 +77,8 @@ You can *probably* get quicker support through there than other channels.
 | **[HideTheGradient](https://github.com/TheBlackParrot/HideTheGradient)**                     | Hides the GradientBackground environment object added into the older environments in newer versions of the game | >= 1.40.8                                    |
 | **[HideTheLogo](https://github.com/TheBlackParrot/HideTheLogo)**                             | Hides the Beat Saber logo in the menu environments                                                              | >= 1.29.1                                    |
 | **[HideThePanels](https://github.com/TheBlackParrot/HideThePanels)**                         | Hides unwanted panels in Beat Saber's Main Menu                                                                 | >= 1.29.1                                    |
-| **[JustTheDistance](https://github.com/TheBlackParrot/JustTheDistance)**                     | Simple Beat Saber map reaction time/JD changer                                                                  | >= 1.40.8                                    |
+| **[JustTheDistance](https://git.gay/TheBlackParrot/BS_JustTheDistance)**                     | Simple Beat Saber map reaction time/JD changer                                                                  | >= 1.40.8                                    |
+| **[LevelerDetailerView](https://git.gay/TheBlackParrot/BS_LevelerDetailerView)**             | Allows further customization of statistics to display for selected maps                                         | >= 1.40.8                                    |
 | **[MenuCoverColors](https://git.gay/TheBlackParrot/BS_MenuCoverColors)**                     | Changes the menu environment colors to reflect the selected map's cover art colors                              | >= 1.29.1                                    |
 | **[MenuFloaters](https://github.com/TheBlackParrot/MenuFloaters)**                           | Changes the amount of LevitatingNote that are present in the menu environment                                   | >= 1.29.1                                    |
 | **[MuteTwitchVODTrack](https://git.gay/TheBlackParrot/BS_MuteTwitchVODTrack)**               | Toggles an audio track on an audio input source in OBS when selecting maps in the menu                          | >= 1.40.8                                    |
