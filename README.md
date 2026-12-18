@@ -24,6 +24,19 @@ The overlays I use on my stream are all my own, and I allow the public to use [a
 
 ----
 
+> [!WARNING]
+> **All mods listed below are private repositories as of December 18th, 2026.** The Beat Saber Modding Group has made it clear that they should be free to take whatever open-licensed code they want and iterate on it with whatever LLM's they want since "the license permits people to do so," and that they should face no repercussions over mass-forking practically every mod in existence and having LLM tooling iterate on it. I don't want people doing this to my mods, and a lot of my older mods had permissive licenses before LLM's became what they are today. I did not see them as a threat at the time, but it's clear to me people in the modding community do not have respect for anyone or anything after brief discussion about the topic. Moderators and community leaders there all agree with each other, so I do not expect anything to change. Majority of mod releases over there seem to be vibe-coded now anyways, so you reap what you sow I guess.
+>
+> I don't like the idea of keeping my code closed source, so that people can review it in case of problems or mod conflicts, and even learn how to do things off of it. This was how I learned to mod. This was how I learned C# at all (and I now consider it my preferred programming language after the few years I've been using it), and it feels completely against my ethics keeping everything behind closed doors. But this is what I have to do going into 2027. I don't know what else to do. I no longer have any control over my own work out in the open.
+>
+> If you don't trust me with closed source code, 100% valid. I wouldn't either with the amount of mods I have listed below. To think I'm seeing "oh yeah closed source is fine" being made as an actual solution to this "problem" and just a few years ago I'd be frowned upon for doing such a thing. Wild times we're in.
+>
+> Repositories on git.gay can allow people in by invite if you have a need to look at something. Please contact me privately if you need to review something, and I'll grant you access to repositories on a case-by-case basis.
+>
+> **Binaries are available through Encore.** I'll work on something over the next little bit to allow downloading binaries of mods directly, and some different way of reporting mod issues. For now, just contact me privately if you need something direct.
+>
+> **This does not currently apply to the Spin Rhythm XD mods.** Community leaders there have made their stance on AI clear to me and it's very much the opposite of what BSMG's is. These will remain open for the foreseeable future.
+
 > [!NOTE]
 > *Older versions of some mods are available in the list of my GitHub repositories. I'm in the process of moving over to git.gay as I update released binaries. **New code from June 6th, 2026 onwards will be pushed to git.gay.***
 
