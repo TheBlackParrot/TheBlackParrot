@@ -33,7 +33,7 @@ The overlays I use on my stream are all my own, and I allow the public to use [a
 >
 > Repositories on git.gay can allow people in by invite if you have a need to look at something. Please contact me privately if you need to review something, and I'll grant you access to repositories on a case-by-case basis.
 >
-> **Binaries are available through Encore.** I'll work on something over the next little bit to allow downloading binaries of mods directly, and some different way of reporting mod issues. For now, just contact me privately if you need something direct.
+> **Binaries are available through Encore and can also be downloaded directly from https://theblackparrot.me/bsmods.** 
 >
 > **This does not currently apply to the Spin Rhythm XD mods.** Community leaders there have made their stance on AI clear to me and it's very much the opposite of what BSMG's is. These will remain open for the foreseeable future.
 
@@ -73,9 +73,7 @@ You can *probably* get quicker support through there than other channels.
 > You'll add https://theblackparrot.me/bsmods/repository.json as a custom repository in the launcher's Settings menu, and listings will appear for applicable Beat Saber versions.
 
 > [!NOTE]
-> All listed mods support the latest (supported) version of the game (1.44.1 as of writing this).
->
-> *Most mods also currently work with the URP update (1.44.2+), although some have issues that I'll get around to fixing after modding these versions are officially supported by BSMG.*
+> All listed mods support the latest (supported) version of the game (1.47.0 as of writing this).
 
 | Mod                                                                                          | Description                                                                                                     | Supported                                    |
 |----------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|----------------------------------------------|
@@ -86,7 +84,6 @@ You can *probably* get quicker support through there than other channels.
 | **[DisableLowPassAudioFilter](https://git.gay/TheBlackParrot/BS_DisableLowPassAudioFilter)** | Disables the low pass audio filter                                                                              | >= 1.29.1                                    |
 | **[EfficientCoverImages](https://git.gay/TheBlackParrot/BS_EfficientCoverImages)**           | Shrinks cover images to speed up texture initialization                                                         | >= 1.39.1                                    |
 | **[EnvironmentParticles](https://git.gay/TheBlackParrot/BS_EnvironmentParticles)**           | Adds distant particles to environments in the game                                                              | >= 1.39.1                                    |
-| **[GameCoverColors](https://git.gay/TheBlackParrot/BS_GameCoverColors)**                     | Makes the in-game color scheme reflect the selected map's cover art colors                                      | >= 1.29.1                                    |
 | **[HideTheGradient](https://github.com/TheBlackParrot/HideTheGradient)**                     | Hides the GradientBackground environment object added into the older environments in newer versions of the game | >= 1.40.8                                    |
 | **[HideTheLogo](https://github.com/TheBlackParrot/HideTheLogo)**                             | Hides the Beat Saber logo in the menu environments                                                              | >= 1.29.1                                    |
 | **[HideThePanels](https://github.com/TheBlackParrot/HideThePanels)**                         | Hides unwanted panels in Beat Saber's Main Menu                                                                 | >= 1.29.1                                    |
